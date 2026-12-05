@@ -1,18 +1,14 @@
-### Hey there!
+### Hi, I'm Andreas 👋
 
-I am an Associate Professor at the Department of Mathematics of Tufts University. To find out more about me, myself, and I, as well as my work, visit [https://andreasmang.github.io](https://andreasmang.github.io). To learn more about my research group and its members, you can visit https://scopagroup.github.io.
+I design scalable algorithms at the interface of **scientific computing, optimization, and machine learning** — methods that combine mechanistic models with data, with applications in imaging.
 
-<!--
-**andreasmang/andreasmang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Associate Professor of Mathematics, Tufts University · Head of the [SCOPA lab](https://scopagroup.github.io)
+🔍 Inverse problems · PDE-constrained optimization · SciML · UQ · GPU/HPC
+📫 Recruiting PhD students: see my [advising page](https://andreasmang.github.io/advising/)
 
-Here are some ideas to get you started:
+**Featured software**
+- [**CLAIRE**](https://github.com/andreasmang/claire): GPU-accelerated large-deformation diffeomorphic image registration that scales from a workstation to a supercomputer
+- [**machine**](https://github.com/andreasmang/machine): mathematical and computational methods for inverse problems
+- [**optik**](https://github.com/andreasmang/optik): an optimization toolkit
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Homepage](https://andreasmang.github.io) · [Google Scholar](https://scholar.google.com/citations?user=CJc0_msAAAAJ) · [ORCID](https://orcid.org/0000-0003-4605-3290)
